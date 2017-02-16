@@ -6,7 +6,7 @@ This site will be provided basic information about the system, use and documenta
 
 If you have ideas, suggestions you can use the feedback form on the page contacts.
 
-***Support the project***
+**Support the project**
 
 See the future, like the idea, you want to make the world better - need all possible assistance, not necessarily financial, can help with translation, with the creation of descriptions of methods, writing tests, design, layout, writing additional modules, etc. Leave a message via the feedback form on the page contact with the subject - "I help you", and in the set subject line, you can do.
 
