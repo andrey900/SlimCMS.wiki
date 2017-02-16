@@ -1,3 +1,1 @@
-
-***
-SlimCMS alpha-0.2.0
+SlimCMS **alpha-0.2.0**
