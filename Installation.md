@@ -16,3 +16,5 @@ or
       composer create-project -s dev andrey900/slimcms .
       php -S 127.0.0.1:8080 -t public/
       open browser url: http://127.0.0.1:8080
+
+> After install create folder: **cache**, **log**. Set permittion from write you root folder for project.
