@@ -9,4 +9,4 @@ Make new logic, or change default.
 
 > This file always return extended class `Slim\App`
 
-Change default loaded file in `public/index.php` to new created file. (`require_once '../app/bootstrap/newfile.php'`)
+Change default loaded file in `public/index.php` to new created file. (`require_once '../app/bootstrap/custom_loader.php'`)
